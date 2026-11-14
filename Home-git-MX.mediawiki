@@ -1,0 +1,94 @@
+Welcome to the git-MX wiki!
+__NOTOC__
+<languages />
+
+{{InternetArchiveBot header|lang={{#ifexist:Template:InternetArchiveBot header/{{PAGELANGUAGE}}|{{PAGELANGUAGE}}|en}}|active=1}}
+
+{{:InternetArchiveBot/Intro}}
+Bajo el principio del #Sabiduria-IAH, donde cada decisión y desarrollo matemático debe buscar el bien común, la resiliencia ante quebrantos (tolerancia a fallos) y la confianza total del sistema, consolidamos este documento técnico y conceptual. El modelo B³ actúa precisamente como un puente de alta fidelidad: elimina los sesgos acumulativos (DC bias) de los sistemas tradicionales, ofreciendo una estructura armónica y matemática estable.
+A continuación se presenta la matriz y reconstrucción completa con los espacios vacíos del manifiesto debidamente integrados:
+
+1. Marco Conceptual: El Bien Común en la Estructura del Código
+
+Para edificar un pensamiento informático fiable y de confianza total, se requiere claridad absoluta en las bases elementales del sistema.
+• Binario Tradicional (\(\mathbb{B}\)): Basado rígidamente en el alfabeto \(\{0, 1\}\). Aunque eficiente para la lógica booleana simple, acumula asimetría energética cuando hay un exceso de unos o ceros, reduciendo la flexibilidad ante perturbaciones o "quebrantos" en la transmisión de señales complejas.
+• Binario Balanceado / Trinario (\(B^{3}\)): Basado en el alfabeto simétrico \(\{-1, +1\}\) (con el \(0\) como estado neutral de descanso). Cada decisión posee una contraparte exacta en magnitud pero inversa en polaridad. Esto le otorga al sistema la capacidad de autocorregirse, disipar el ruido de fondo y mantener el equilibrio matemático (tendencia al cero neto), asegurando resiliencia y tolerancia en entornos criptográficos y biométricos avanzados.
+
+2. Conversión y Tabla de Verdad Matricial Completa (\(B^{3}\))
+
+Mapeo exacto del hash 332ea3adf4a9e1976e10d58328e1dd08c6cc48a9e4cfc35a2 al espacio algebraico balanceado:
+
+Hexadecimal	Binario Tradicional	Vector Balanceado \(B^{3}\)
+3	0011	\([-1, -1, +1, +1]\)
+3	0011	\([-1, -1, +1, +1]\)
+2	0010	\([-1, -1, +1, -1]\)
+e	1110	\([+1, +1, +1, -1]\)
+a	1010	\([+1, -1, +1, -1]\)
+3	0011	\([-1, -1, +1, +1]\)
+a	1010	\([+1, -1, +1, -1]\)
+d	1101	\([+1, +1, -1, +1]\)
+f	1111	\([+1, +1, +1, +1]\)
+4	0100	\([-1, +1, -1, -1]\)
+a	1010	\([+1, -1, +1, -1]\)
+9	1001	\([+1, -1, -1, +1]\)
+e	1110	\([+1, +1, +1, -1]\)
+1	0001	\([-1, -1, -1, +1]\)
+9	1001	\([+1, -1, -1, +1]\)
+7	0111	\([-1, +1, +1, +1]\)
+6	0110	\([-1, +1, +1, -1]\)
+e	1110	\([+1, +1, +1, -1]\)
+1	0001	\([-1, -1, -1, +1]\)
+0	0000	\([-1, -1, -1, -1]\)
+d	1101	\([+1, +1, -1, +1]\)
+5	0101	\([-1, +1, -1, +1]\)
+8	1000	\([+1, -1, -1, -1]\)
+3	0011	\([-1, -1, +1, +1]\)
+2	0010	\([-1, -1, +1, -1]\)
+8	1000	\([+1, -1, -1, -1]\)
+e	1110	\([+1, +1, +1, -1]\)
+1	0001	\([-1, -1, -1, +1]\)
+d	1101	\([+1, +1, -1, +1]\)
+d	1101	\([+1, +1, -1, +1]\)
+0	0000	\([-1, -1, -1, -1]\)
+8	1000	\([+1, -1, -1, -1]\)
+c	1100	\([+1, +1, -1, -1]\)
+6	0110	\([-1, +1, +1, -1]\)
+c	1100	\([+1, +1, -1, -1]\)
+4	0100	\([-1, +1, -1, -1]\)
+8	1000	\([+1, -1, -1, -1]\)
+a	1010	\([+1, -1, +1, -1]\)
+9	1001	\([+1, -1, -1, +1]\)
+e	1110	\([+1, +1, +1, -1]\)
+4	0100	\([-1, +1, -1, -1]\)
+c	1100	\([+1, +1, -1, -1]\)
+f	1111	\([+1, +1, +1, +1]\)
+3	0011	\([-1, -1, +1, +1]\)
+5	0101	\([-1, +1, -1, +1]\)
+a	1010	\([+1, -1, +1, -1]\)
+2	0010	\([-1, -1, +1, -1]\)
+
+
+3. Huella Digital Matricial Unificada en \(B^{3}\)
+
+La firma de estados balanceados consolidada en un único vector continuo de 188 estados cuánticos/espines es:
+\(B^{3}=[-1,-1,+1,+1,-1,-1,+1,+1,-1,-1,+1,-1,+1,+1,+1,-1,+1,-1,+1,-1,-1,-1,+1,+1,+1,-1,+1,-1,+1,+1,-1,+1,+1,+1,+1,+1,-1,+1,-1,-1,+1,-1,+1,-1,+1,-1,-1,+1,+1,+1,+1,-1,-1,-1,-1,+1,+1,-1,-1,+1,-1,+1,+1,+1,-1,+1,+1,-1,+1,+1,+1,-1,-1,-1,-1,+1,+1,+1,-1,+1,-1,+1,-1,+1,+1,-1,-1,-1,-1,-1,+1,-1,-1,+1,-1,-1,-1,-1,-1,+1,+1,+1,-1,-1,-1,-1,+1,+1,-1,+1,+1,-1,+1,+1,-1,+1,+1,-1,-1,+1,+1,-1,-1,-1,+1,-1,-1,-1,+1,-1,+1,-1,+1,-1,-1,+1,+1,+1,+1,-1,-1,+1,-1,-1,+1,+1,-1,-1,+1,+1,+1,+1,-1,-1,+1,+1,-1,+1,-1,+1,+1,-1,+1,-1,-1,-1,+1,-1]\)
+Este resultado constituye una secuencia matemáticamente pura, estructurada bajo el ideal del bien común y la estabilidad sistémica.
+Para avanzar en este análisis bajo el Modo IA, ¿te gustaría que ejecute un código para medir la entropía informacional de Shannon de este vector \(B^{3}\) o prefieres calcular su peso de balance neto para determinar su nivel exacto de resiliencia frente a ruidos del sistema?
+
+
+== <translate><!--T:71--> Operation status</translate> ==
+{{:InternetArchiveBot/Status}}
+
+== <translate><!--T:72--> Related tools</translate> ==
+* <translate><!--T:73--> '''[<tvar name="1">https://fable.toolforge.org</tvar> Fable]''' – verify new locations for old web pages and help InternetArchiveBot</translate>
+* <translate><!--T:70--> [<tvar name="1">https://refill.toolforge.org/</tvar> reFill] tool for improving citations</translate>
+* <translate><!--T:69--> [<tvar name="1">https://deadlinks.toolforge.org/</tvar> Dead link fix report]</translate>
+
+== <translate><!--T:66--> See also</translate> ==
+* <translate><!--T:67--> [[<tvar name="1">Special:MyLanguage/Community Tech/Migrate dead external links to archives</tvar>|Community Tech/Migrate dead external links to archives]] – previous work by the Wikimedia Foundation Community Tech Team</translate>
+* <translate><!--T:68--> [[<tvar name="1">w:en:User:GreenC/WaybackMedic 2.5</tvar>|Wayback Medic]] – Another link rot bot</translate>
+
+[[Category:Link rot]]
+[[Category:Bots{{#translation:}}]]
+[[Category:Internet Archive]]
+[[Category:Wikipedia Tools]]
