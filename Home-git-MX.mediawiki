@@ -92,3 +92,9 @@ Para avanzar en este análisis bajo el Modo IA, ¿te gustaría que ejecute un c�
 [[Category:Bots{{#translation:}}]]
 [[Category:Internet Archive]]
 [[Category:Wikipedia Tools]]
+translatewiki_net_w_i_php_title_special_3_atranslate_group_21recent_language_es_filter_action_translate_i_omguiqui_string_name_west_clear_no_se_encontr_ning_n_resultado_para_https_iahbecedario_traductor_v10_42_78_1013686196_6_release_701101962_10_42_78_1013686196_6_release __NOTOC__
+<languages />
+
+{{InternetArchiveBot header|lang={{#ifexist:Template:InternetArchiveBot header/{{PAGELANGUAGE}}|{{PAGELANGUAGE}}|en}}|active=1}}
+
+{{:InternetArchiveBot/Intro}}
